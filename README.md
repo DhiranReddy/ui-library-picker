@@ -74,7 +74,8 @@ These projects change quickly, so Claude checks their current docs before instal
 [Immersive Storefront](https://github.com/DhiranReddy/immersive-storefront) ·
 [Remove AI Tells](https://github.com/DhiranReddy/remove-ai-tells) ·
 [Design Translator](https://github.com/DhiranReddy/design-translator) ·
-[SEO Launch](https://github.com/DhiranReddy/seo-launch)
+[SEO Launch](https://github.com/DhiranReddy/seo-launch) ·
+[Site Motion](https://github.com/DhiranReddy/site-motion)
 
 ## License
 
