@@ -75,7 +75,8 @@ These projects change quickly, so Claude checks their current docs before instal
 [Remove AI Tells](https://github.com/DhiranReddy/remove-ai-tells) ·
 [Design Translator](https://github.com/DhiranReddy/design-translator) ·
 [SEO Launch](https://github.com/DhiranReddy/seo-launch) ·
-[Site Motion](https://github.com/DhiranReddy/site-motion)
+[Site Motion](https://github.com/DhiranReddy/site-motion) ·
+[Animation Toolkit](https://github.com/DhiranReddy/animation-toolkit)
 
 ## License
 
