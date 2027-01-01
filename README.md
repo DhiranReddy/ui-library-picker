@@ -76,6 +76,7 @@ These projects change quickly, so Claude checks their current docs before instal
 [Design Translator](https://github.com/DhiranReddy/design-translator) ·
 [SEO Launch](https://github.com/DhiranReddy/seo-launch) ·
 [Site Motion](https://github.com/DhiranReddy/site-motion) ·
+[Archive Film](https://github.com/DhiranReddy/archive-film) ·
 [Animation Toolkit](https://github.com/DhiranReddy/animation-toolkit)
 
 ## License
